@@ -48,7 +48,7 @@ bot = Bot(token=API_TOKEN)
 storage = MemoryStorage()
 dp = Dispatcher(bot, storage=storage)
 
-START_ADMINS = [6486825926, 8065618035]  # dastlabki adminlar
+START_ADMINS = [7483732504, 5959511392]  # dastlabki adminlar
 ADMINS = set(START_ADMINS)
 
 # === KEYBOARDS ===
